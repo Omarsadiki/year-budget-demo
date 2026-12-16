@@ -1198,7 +1198,7 @@ VIEWS.welcome=()=>`<div class="welcome"><img class="logo" src="logo.svg" alt="" 
  ${syncOn()?`<button class="opt" onclick="acctGoogle()"><span class="oi">${lu('log-in',21)}</span><div><b>I already use it on another device</b><span class="mini">Sign in with Google to bring your budget here.</span></div></button>${preSync()}`:''}</div>`;
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();const tg=e.target.tagName;if(['INPUT','TEXTAREA','SELECT'].includes(tg)||e.metaKey||e.ctrlKey)return;if(e.key==='h'&&page!=='welcome'){toggleHide();return}if(e.key==='n'&&!document.getElementById('modal').classList.contains('on')&&page!=='welcome'){e.preventDefault();txForm()}});
-const DEMO=true;const DEMO_MAX=30;const ETSY_URL='https://www.etsy.com/shop/VowLedgerStudio';
+const DEMO=true;const DEMO_MAX=30;const ETSY_URL='https://www.etsy.com/listing/4642158501/budget-planner-app-paycheck-tracker';
 function demoLeft(){return Math.max(0,DEMO_MAX-(S.demoAdded||0))}
 function upsell(why){openM(`<div class="cele"><div class="bigi gold" style="width:60px;height:60px;margin:0 auto">${lu('sparkles',28)}</div><h2>${why||'You have used your 30 demo entries'}</h2><p class="sub" style="margin:0 auto 14px">The full Year Budget has no limits. Pay once, use it every year.</p>
   <div class="ul">${['Unlimited spending, bills and goals','Bank CSV import and export','Savings challenges and cash envelopes','PIN lock, backups and move to a new device','Free updates, no subscription'].map(x=>`<div>${lu('circle-check',16)}<span>${x}</span></div>`).join('')}</div>
